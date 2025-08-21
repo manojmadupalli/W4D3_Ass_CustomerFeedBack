@@ -1,0 +1,33 @@
+﻿@page
+@model CustomerFeedbackPortal.Pages.Feedback.IndexModel
+@{
+    ViewData["Title"] = "Submit Feedback";
+}
+
+<h2>Customer Feedback</h2>
+
+<form method="post">
+    <div>
+        <label asp-for="Feedback.Name"></label>
+        @Html.StyledInputFor(m => m.Feedback.Name, "Your Name", "styled-input")
+        <span asp-validation-for="Feedback.Name"></span>
+    </div>
+    <div>
+        <label asp-for="Feedback.Email"></label>
+        @Html.StyledInputFor(m => m.Feedback.Email, "Your Email", "styled-input")
+        <span asp-validation-for="Feedback.Email"></span>
+    </div>
+    <div>
+        <label>Rate your experience:</label>
+        <star-rating rating="@Model.Feedback.Rating" name="Feedback.Rating"></star-rating>
+        <span asp-validation-for="Feedback.Rating"></span>
+    </div>
+    <div>
+        <label asp-for="Feedback.Comments"></label>
+        <textarea asp-for="Feedback.Comments" class="styled-input"></textarea>
+        <span asp-validation-for="Feedback.Comments"></span>
+    </div>
+    <button type="submit">Submit Feedback</button>
+</form>
+
+<a asp-page="./Submitted" class="nav-link">View Submitted Feedback</a>

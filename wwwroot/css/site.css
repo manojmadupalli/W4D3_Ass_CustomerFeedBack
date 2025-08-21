@@ -1,0 +1,14 @@
+.styled-input {
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    padding: 6px;
+    width: 100%;
+}
+.star-rating-widget label {
+    font-size: 2em;
+    color: gold;
+    cursor: pointer;
+}
+.star-rating-widget input[type="radio"] {
+    display: none;
+}

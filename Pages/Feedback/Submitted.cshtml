@@ -1,0 +1,11 @@
+@page
+@{
+    ViewData["Title"] = "Feedback Submitted";
+}
+
+<h2>Thank You!</h2>
+<p>Name : @TempData["FeedbackName"]</p>
+<p>Email : @TempData["FeedbackEmail"]</p>
+<p>Rating : @TempData["FeedbackRating"]</p>
+<p>Comments: @TempData["FeedbackComments"]</p>
+<a asp-page="./Index">Submit Another Feedback</a>
